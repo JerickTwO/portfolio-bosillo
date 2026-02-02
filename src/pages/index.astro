@@ -1,17 +1,338 @@
 ---
+import "./style.css";
 
 ---
+<!DOCTYPE html>
+<html lang="es" class="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Jorge Loor - Erudito-Dev</title>
+  <script is:inline>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            background: 'hsl(var(--background))',
+            foreground: 'hsl(var(--foreground))',
+            card: 'hsl(var(--card))',
+            'card-foreground': 'hsl(var(--card-foreground))',
+            border: 'hsl(var(--border))',
+            primary: 'hsl(var(--primary))',
+            secondary: 'hsl(var(--secondary))',
+            'secondary-foreground': 'hsl(var(--secondary-foreground))',
+            'muted-foreground': 'hsl(var(--muted-foreground))',
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    :root {
+      --background: 0 0% 100%;
+      --foreground: 222.2 84% 4.9%;
+      --card: 0 0% 100%;
+      --card-foreground: 222.2 84% 4.9%;
+      --border: 214.3 31.8% 91.4%;
+      --primary: 222.2 47.4% 11.2%;
+      --secondary: 210 40% 96%;
+      --secondary-foreground: 222.2 84% 4.9%;
+      --muted-foreground: 215.4 16.3% 46.9%;
+    }
 
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
-	</head>
-	<body>
-		<h1>Astro</h1>
-	</body>
+    .dark {
+      --background: 222.2 84% 4.9%;
+      --foreground: 210 40% 98%;
+      --card: 222.2 84% 4.9%;
+      --card-foreground: 210 40% 98%;
+      --border: 217.2 32.6% 17.5%;
+      --primary: 210 40% 98%;
+      --secondary: 217.2 32.6% 17.5%;
+      --secondary-foreground: 210 40% 98%;
+      --muted-foreground: 215 20.2% 65.1%;
+    }
+
+    body {
+      background-color: hsl(var(--background));
+      color: hsl(var(--foreground));
+    }
+  </style>
+</head>
+<body>
+
+  <div class="min-h-screen bg-background text-foreground transition-colors duration-300">
+      <nav class="fixed top-0 left-0 right-0 z-50 bg-background/80 backdrop-blur-md border-b border-border">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+          <a href="#" class="text-xl font-bold text-primary">
+            <span class="text-emerald-500">&lt;</span>
+            Erudito-Dev
+            <span class="text-emerald-500">/&gt;</span>
+          </a>
+
+          <div class="hidden md:flex items-center gap-8">
+            <a href="#skills" class="text-muted-foreground hover:text-foreground transition-colors nav-link">
+              <span data-es="Habilidades" data-en="Skills">Habilidades</span>
+            </a>
+            <a href="#courses" class="text-muted-foreground hover:text-foreground transition-colors nav-link">
+              <span data-es="Cursos" data-en="Courses">Cursos</span>
+            </a>
+            <a href="#contact" class="text-muted-foreground hover:text-foreground transition-colors nav-link">
+              <span data-es="Contacto" data-en="Contact">Contacto</span>
+            </a>
+          </div>
+
+          <div class="flex items-center gap-4">
+            <button id="langToggle" class="px-3 py-1.5 rounded-lg bg-secondary text-secondary-foreground text-sm font-medium hover:bg-secondary/80 transition-colors">
+              EN
+            </button>
+            <button id="darkToggle" class="p-2 rounded-lg bg-secondary hover:bg-secondary/80 transition-colors" aria-label="Toggle dark mode">
+              <svg class="w-5 h-5 sun-icon hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" />
+              </svg>
+              <svg class="w-5 h-5 moon-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </nav>
+
+      <section class="min-h-screen flex items-center justify-center pt-20 px-6">
+        <div class="max-w-6xl mx-auto gap-12 flex flex-col md:flex-row w-full justify-between items-center">
+          <div class="space-y-6">
+            <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-emerald-500/10 text-emerald-500 text-sm font-medium">
+              <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+              <span data-es="Ecuador" data-en="Ecuador">Ecuador</span>
+            </div>
+
+            <h1 class="text-4xl md:text-6xl font-bold leading-tight text-balance">
+              <span data-es="Hola, soy" data-en="Hi, I'm">Hola, soy</span>
+              <span class="text-emerald-500">Jorge Loor</span>
+            </h1>
+
+            <p class="text-lg text-muted-foreground leading-relaxed max-w-lg hero-description" 
+               data-es="Desarrollador autodidacta apasionado por la programación. Comencé con JavaScript como Frontend. Ahora trabajo con C# y tecnologías .NET para dedicarme al Backend y Unity. Cada día tengo un nuevo objetivo por alcanzar."
+               data-en="Self-taught developer passionate about programming. I started with JavaScript as Frontend. Now I work with C# and .NET technologies for Backend and Unity. Every day I have a new goal to achieve.">
+              Desarrollador autodidacta apasionado por la programación. Comencé con JavaScript como Frontend. Ahora trabajo con C# y tecnologías .NET para dedicarme al Backend y Unity. Cada día tengo un nuevo objetivo por alcanzar.
+            </p>
+
+            <p class="text-muted-foreground">
+              <span data-es="Encuéntrame como" data-en="Find me as">Encuéntrame como</span>
+              <a href="https://twitter.com/theerudito" target="_blank" rel="noopener noreferrer" class="text-emerald-500 hover:underline font-medium">
+                @theerudito
+              </a>
+            </p>
+
+            <div class="flex flex-wrap gap-4 pt-4">
+              <a href="#" class="inline-flex items-center gap-2 px-6 py-3 rounded-lg bg-emerald-500 text-white font-medium hover:bg-emerald-600 transition-colors">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+                </svg>
+                <span data-es="Descargar CV" data-en="Download CV">Descargar CV</span>
+              </a>
+              <div class="flex items-center gap-3">
+                 <a href="https://github.com/theerudito" target="_blank" class="p-3 rounded-lg bg-secondary hover:bg-secondary/80 transition-colors"><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" /></svg></a>
+              </div>
+            </div>
+          </div>
+          <div class="relative flex justify-center">
+            <div class="relative">
+              <div class="absolute inset-0 bg-linear-to-br from-emerald-500/20 to-emerald-500/5 rounded-full blur-3xl"></div>
+              <div class="relative w-72 h-72 md:w-96 md:h-96 rounded-full bg-linear-to-br from-emerald-500 to-emerald-600 p-1">
+                <div class="w-full h-full rounded-full bg-background flex items-center justify-center">
+                  <span class="text-6xl md:text-8xl font-bold text-emerald-500">JL</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills" class="py-20 px-6">
+        <div class="max-w-6xl mx-auto">
+          <div class="text-center mb-16">
+            <h2 class="text-3xl md:text-4xl font-bold mb-4" data-es="Mis Habilidades" data-en="My Skills">Mis Habilidades</h2>
+            <p class="text-muted-foreground" data-es="Tecnologías con las que trabajo" data-en="Technologies I work with">Tecnologías con las que trabajo</p>
+          </div>
+
+          <div id="skills-grid" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-4">
+             </div>
+        </div>
+      </section>
+
+      <section id="courses" class="py-20 px-6 bg-secondary/30">
+        <div class="max-w-6xl mx-auto">
+          <div class="text-center mb-16">
+            <h2 class="text-3xl md:text-4xl font-bold mb-4" data-es="Mis Cursos" data-en="My Courses">Mis Cursos</h2>
+            <p class="text-muted-foreground" data-es="Recursos de aprendizaje que he completado" data-en="Learning resources I have completed">Recursos de aprendizaje que he completado</p>
+          </div>
+
+          <div id="courses-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            </div>
+        </div>
+      </section>
+
+      <section id="contact" class="py-20 px-6">
+		
+        <div class="max-w-2xl mx-auto">
+          <div class="text-center mb-16">
+            <h2 class="text-3xl md:text-4xl font-bold mb-4" data-es="Contáctame" data-en="Contact Me">Contáctame</h2>
+            <p class="text-muted-foreground" data-es="Estoy disponible para proyectos freelance" data-en="I'm available for freelance projects">Estoy disponible para proyectos freelance</p>
+          </div>
+          <form id="contactForm" class="space-y-6">
+            <div>
+              <label for="name" class="block text-sm font-medium mb-2" data-es="Nombre" data-en="Name">Nombre</label>
+              <input type="text" id="name" name="name" class="w-full px-4 py-3 rounded-lg bg-secondary border border-border focus:border-emerald-500 focus:ring-1 focus:ring-emerald-500 outline-none transition-colors" required />
+            </div>
+            <div>
+                <label for="email" class="block text-sm font-medium mb-2" data-es="Correo" data-en="Email">Correo</label>
+                <input type="email" id="email" name="email" class="w-full px-4 py-3 rounded-lg bg-secondary border border-border focus:border-emerald-500 focus:ring-1 focus:ring-emerald-500 outline-none transition-colors" required />
+            </div>
+            <div>
+                <label for="message" class="block text-sm font-medium mb-2" data-es="Mensaje" data-en="Message">Mensaje</label>
+                <textarea id="message" name="message" rows="5" class="w-full px-4 py-3 rounded-lg bg-secondary border border-border focus:border-emerald-500 focus:ring-1 focus:ring-emerald-500 outline-none transition-colors resize-none" required></textarea>
+            </div>
+            <button type="submit" class="w-full py-3 rounded-lg bg-emerald-500 text-white font-medium hover:bg-emerald-600 transition-colors" data-es="Enviar Mensaje" data-en="Send Message">Enviar Mensaje</button>
+          </form>
+        </div>
+      </section>
+
+      <footer class="py-8 px-6 border-t border-border">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4">
+          <p class="text-muted-foreground text-sm">
+            Erudito-Dev © <span id="currentYear">2024</span> <span data-es="Todos los derechos reservados" data-en="All rights reserved">Todos los derechos reservados</span>
+          </p>
+        </div>
+      </footer>
+    </div>
+
+  <script>
+    const skills = [
+        { name: "JavaScript", color: "#F7DF1E" },
+        { name: "TypeScript", color: "#3178C6" },
+        { name: "React", color: "#61DAFB" },
+        { name: "C#", color: "#512BD4" },
+        { name: "Go", color: "#00ADD8" },
+        { name: "PostgresDB", color: "#336791" },
+        { name: "Unity", color: "#000000" },
+        { name: "WinDev", color: "#A0A0A0" },
+        { name: "MongoDB", color: "#47A248" },
+        { name: "Git", color: "#21d3dd" },
+    ];
+
+    const courses = [
+        { name: "HTML", color: "#E34F26" },
+        { name: "CSS", color: "#1572B6" },
+        { name: "JavaScript", color: "#F7DF1E" },
+        { name: "React", color: "#61DAFB" },
+        { name: "C#", color: "#512BD4" },
+        { name: "Go", color: "#00ADD8" },
+    ];
+
+    const skillsContainer = document.getElementById('skills-grid');
+    const skillsHTML = skills.map(skill => `
+        <div class="group p-6 rounded-xl bg-card border border-border hover:border-emerald-500/50 transition-all duration-300 hover:-translate-y-1">
+            <div class="w-12 h-12 mx-auto mb-4 rounded-lg flex items-center justify-center text-white font-bold text-lg" style="background-color: ${skill.color}">
+                ${skill.name.charAt(0)}
+            </div>
+            <p class="text-center text-sm font-medium">${skill.name}</p>
+        </div>
+    `).join('');
+    if (skillsContainer) {
+      skillsContainer.innerHTML = skillsHTML;
+    }
+
+    const coursesContainer = document.getElementById('courses-grid');
+    const coursesHTML = courses.map(course => `
+        <div class="group p-6 rounded-xl bg-card border border-border hover:border-emerald-500/50 transition-all duration-300">
+            <div class="w-full h-32 rounded-lg mb-4 flex items-center justify-center" style="background-color: ${course.color}15">
+                <span class="text-4xl font-bold" style="color: ${course.color}">${course.name}</span>
+            </div>
+            <h3 class="text-lg font-semibold mb-3">${course.name}</h3>
+            <a href="#" class="inline-flex items-center gap-2 text-emerald-500 hover:text-emerald-400 font-medium text-sm">
+                <span data-es="Ver Curso" data-en="Go to Course">Ver Curso</span>
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+                </svg>
+            </a>
+        </div>
+    `).join('');
+    if (coursesContainer) {
+      coursesContainer.innerHTML = coursesHTML;
+    }
+
+    const currentYearElement = document.getElementById('currentYear');
+    if (currentYearElement) {
+      currentYearElement.textContent = new Date().getFullYear().toString();
+    }
+
+    let currentLanguage = 'es';
+    
+    function updateLanguage() {
+      const elements = document.querySelectorAll('[data-es][data-en]');
+      elements.forEach(el => {
+        const text = currentLanguage === 'es' ? el.getAttribute('data-es') : el.getAttribute('data-en');
+        if (el instanceof HTMLInputElement && el.hasAttribute('placeholder')) {
+          el.placeholder = text || "";
+        } else if (el.hasAttribute('data-es') && el.hasAttribute('data-en')) {
+          el.textContent = text;
+        }
+      });
+      
+      const langToggle = document.getElementById('langToggle');
+      if (langToggle) {
+        langToggle.textContent = currentLanguage === 'es' ? 'EN' : 'ES';
+      }
+      document.documentElement.lang = currentLanguage;
+    }
+
+    const langToggleBtn = document.getElementById('langToggle');
+    if (langToggleBtn) {
+      langToggleBtn.addEventListener('click', () => {
+        currentLanguage = currentLanguage === 'es' ? 'en' : 'es';
+        updateLanguage();
+      });
+    }
+
+    let isDarkMode = true;
+    
+    function updateDarkMode() {
+      document.documentElement.classList.toggle('dark', isDarkMode);
+      const sunIcon = document.querySelector('.sun-icon');
+      const moonIcon = document.querySelector('.moon-icon');
+      
+      if (sunIcon && moonIcon) {
+        if (isDarkMode) {
+          sunIcon.classList.add('hidden');
+          moonIcon.classList.remove('hidden');
+        } else {
+          sunIcon.classList.remove('hidden');
+          moonIcon.classList.add('hidden');
+        }
+      }
+    }
+
+    const darkToggleBtn = document.getElementById('darkToggle');
+    if (darkToggleBtn) {
+      darkToggleBtn.addEventListener('click', () => {
+        isDarkMode = !isDarkMode;
+        updateDarkMode();
+      });
+    }
+
+    const contactForm = document.getElementById('contactForm');
+    if (contactForm) {
+      contactForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const message = currentLanguage === 'es' ? 'Mensaje enviado!' : 'Message sent!';
+      alert(message);
+      (e.target as HTMLFormElement).reset();
+    })};
+
+    updateLanguage();
+    updateDarkMode();
+  </script>
+
+</body>
 </html>
