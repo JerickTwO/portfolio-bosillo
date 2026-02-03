@@ -1,97 +1,138 @@
 ---
 import "./style.css";
-
 ---
-<!DOCTYPE html>
+
+<!doctype html>
 <html lang="es" class="dark">
-<head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Jorge Loor - Erudito-Dev</title>
-  <script is:inline>
-    tailwind.config = {
-      darkMode: 'class',
-      theme: {
-        extend: {
-          colors: {
-            background: 'hsl(var(--background))',
-            foreground: 'hsl(var(--foreground))',
-            card: 'hsl(var(--card))',
-            'card-foreground': 'hsl(var(--card-foreground))',
-            border: 'hsl(var(--border))',
-            primary: 'hsl(var(--primary))',
-            secondary: 'hsl(var(--secondary))',
-            'secondary-foreground': 'hsl(var(--secondary-foreground))',
-            'muted-foreground': 'hsl(var(--muted-foreground))',
-          }
-        }
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Portafolio | Jorge Loor</title>
+    <script is:inline>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              background: "hsl(var(--background))",
+              foreground: "hsl(var(--foreground))",
+              card: "hsl(var(--card))",
+              "card-foreground": "hsl(var(--card-foreground))",
+              border: "hsl(var(--border))",
+              primary: "hsl(var(--primary))",
+              secondary: "hsl(var(--secondary))",
+              "secondary-foreground": "hsl(var(--secondary-foreground))",
+              "muted-foreground": "hsl(var(--muted-foreground))",
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      :root {
+        --background: 0 0% 100%;
+        --foreground: 222.2 84% 4.9%;
+        --card: 0 0% 100%;
+        --card-foreground: 222.2 84% 4.9%;
+        --border: 214.3 31.8% 91.4%;
+        --primary: 222.2 47.4% 11.2%;
+        --secondary: 210 40% 96%;
+        --secondary-foreground: 222.2 84% 4.9%;
+        --muted-foreground: 215.4 16.3% 46.9%;
       }
-    }
-  </script>
-  <style>
-    :root {
-      --background: 0 0% 100%;
-      --foreground: 222.2 84% 4.9%;
-      --card: 0 0% 100%;
-      --card-foreground: 222.2 84% 4.9%;
-      --border: 214.3 31.8% 91.4%;
-      --primary: 222.2 47.4% 11.2%;
-      --secondary: 210 40% 96%;
-      --secondary-foreground: 222.2 84% 4.9%;
-      --muted-foreground: 215.4 16.3% 46.9%;
-    }
 
-    .dark {
-      --background: 222.2 84% 4.9%;
-      --foreground: 210 40% 98%;
-      --card: 222.2 84% 4.9%;
-      --card-foreground: 210 40% 98%;
-      --border: 217.2 32.6% 17.5%;
-      --primary: 210 40% 98%;
-      --secondary: 217.2 32.6% 17.5%;
-      --secondary-foreground: 210 40% 98%;
-      --muted-foreground: 215 20.2% 65.1%;
-    }
+      .dark {
+        --background: 222.2 84% 4.9%;
+        --foreground: 210 40% 98%;
+        --card: 222.2 84% 4.9%;
+        --card-foreground: 210 40% 98%;
+        --border: 217.2 32.6% 17.5%;
+        --primary: 210 40% 98%;
+        --secondary: 217.2 32.6% 17.5%;
+        --secondary-foreground: 210 40% 98%;
+        --muted-foreground: 215 20.2% 65.1%;
+      }
 
-    body {
-      background-color: hsl(var(--background));
-      color: hsl(var(--foreground));
-    }
-  </style>
-</head>
-<body>
-
-  <div class="min-h-screen bg-background text-foreground transition-colors duration-300">
-      <nav class="fixed top-0 left-0 right-0 z-50 bg-background/80 backdrop-blur-md border-b border-border">
-        <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+      body {
+        background-color: hsl(var(--background));
+        color: hsl(var(--foreground));
+      }
+    </style>
+  </head>
+  <body>
+    <div
+      class="min-h-screen bg-background text-foreground transition-colors duration-300"
+    >
+      <nav
+        class="fixed top-0 left-0 right-0 z-50 bg-background/80 backdrop-blur-md border-b border-border"
+      >
+        <div
+          class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between"
+        >
           <a href="#" class="text-xl font-bold text-primary">
             <span class="text-emerald-500">&lt;</span>
-            Erudito-Dev
+            Between Bytes Software
             <span class="text-emerald-500">/&gt;</span>
           </a>
 
           <div class="hidden md:flex items-center gap-8">
-            <a href="#skills" class="text-muted-foreground hover:text-foreground transition-colors nav-link">
+            <a
+              href="#skills"
+              class="text-muted-foreground hover:text-foreground transition-colors nav-link"
+            >
               <span data-es="Habilidades" data-en="Skills">Habilidades</span>
             </a>
-            <a href="#courses" class="text-muted-foreground hover:text-foreground transition-colors nav-link">
+            <a
+              href="#courses"
+              class="text-muted-foreground hover:text-foreground transition-colors nav-link"
+            >
               <span data-es="Cursos" data-en="Courses">Cursos</span>
             </a>
-            <a href="#contact" class="text-muted-foreground hover:text-foreground transition-colors nav-link">
+            <a
+              href="#contact"
+              class="text-muted-foreground hover:text-foreground transition-colors nav-link"
+            >
               <span data-es="Contacto" data-en="Contact">Contacto</span>
             </a>
           </div>
 
           <div class="flex items-center gap-4">
-            <button id="langToggle" class="px-3 py-1.5 rounded-lg bg-secondary text-secondary-foreground text-sm font-medium hover:bg-secondary/80 transition-colors">
-              EN
+            <button
+              id="langToggle"
+              class="px-3 py-1.5 rounded-lg bg-secondary text-secondary-foreground text-sm font-medium hover:bg-secondary/80 transition-colors"
+            >
+              ES
             </button>
-            <button id="darkToggle" class="p-2 rounded-lg bg-secondary hover:bg-secondary/80 transition-colors" aria-label="Toggle dark mode">
-              <svg class="w-5 h-5 sun-icon hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z" />
+            <button
+              id="darkToggle"
+              class="p-2 rounded-lg bg-secondary hover:bg-secondary/80 transition-colors"
+              aria-label="Toggle dark mode"
+            >
+              <svg
+                class="w-5 h-5 sun-icon hidden"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"
+                ></path>
               </svg>
-              <svg class="w-5 h-5 moon-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z" />
+              <svg
+                class="w-5 h-5 moon-icon"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"
+                ></path>
               </svg>
             </button>
           </div>
@@ -99,50 +140,97 @@ import "./style.css";
       </nav>
 
       <section class="min-h-screen flex items-center justify-center pt-20 px-6">
-        <div class="max-w-6xl mx-auto gap-12 flex flex-col md:flex-row w-full justify-between items-center">
+        <div
+          class="max-w-6xl mx-auto gap-12 flex flex-col md:flex-row w-full justify-between items-center"
+        >
           <div class="space-y-6">
-            <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-emerald-500/10 text-emerald-500 text-sm font-medium">
-              <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+            <div
+              class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-emerald-500/10 text-emerald-500 text-sm font-medium"
+            >
+              <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"
+              ></span>
               <span data-es="Ecuador" data-en="Ecuador">Ecuador</span>
             </div>
 
-            <h1 class="text-4xl md:text-6xl font-bold leading-tight text-balance">
+            <h1
+              class="text-4xl md:text-6xl font-bold leading-tight text-balance"
+            >
               <span data-es="Hola, soy" data-en="Hi, I'm">Hola, soy</span>
               <span class="text-emerald-500">Jorge Loor</span>
             </h1>
 
-            <p class="text-lg text-muted-foreground leading-relaxed max-w-lg hero-description" 
-               data-es="Desarrollador autodidacta apasionado por la programación. Comencé con JavaScript como Frontend. Ahora trabajo con C# y tecnologías .NET para dedicarme al Backend y Unity. Cada día tengo un nuevo objetivo por alcanzar."
-               data-en="Self-taught developer passionate about programming. I started with JavaScript as Frontend. Now I work with C# and .NET technologies for Backend and Unity. Every day I have a new goal to achieve.">
-              Desarrollador autodidacta apasionado por la programación. Comencé con JavaScript como Frontend. Ahora trabajo con C# y tecnologías .NET para dedicarme al Backend y Unity. Cada día tengo un nuevo objetivo por alcanzar.
+            <p
+              class="text-lg text-muted-foreground leading-relaxed max-w-lg hero-description"
+              data-es="Desarrollador autodidacta apasionado por la programación. Comencé con JavaScript como Frontend. Ahora trabajo con C# y tecnologías .NET para dedicarme al Backend y Unity. Cada día tengo un nuevo objetivo por alcanzar."
+              data-en="Self-taught developer passionate about programming. I started with JavaScript as Frontend. Now I work with C# and .NET technologies for Backend and Unity. Every day I have a new goal to achieve."
+            >
+              Desarrollador autodidacta apasionado por la programación. Comencé
+              con JavaScript como Frontend. Ahora trabajo con C# y tecnologías
+              .NET para dedicarme al Backend y Unity. Cada día tengo un nuevo
+              objetivo por alcanzar.
             </p>
 
             <p class="text-muted-foreground">
-              <span data-es="Encuéntrame como" data-en="Find me as">Encuéntrame como</span>
-              <a href="https://twitter.com/theerudito" target="_blank" rel="noopener noreferrer" class="text-emerald-500 hover:underline font-medium">
+              <span data-es="Encuéntrame como" data-en="Find me as"
+                >Encuéntrame como</span
+              >
+              <a
+                href="https://twitter.com/theerudito"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="text-emerald-500 hover:underline font-medium"
+              >
                 @theerudito
               </a>
             </p>
 
             <div class="flex flex-wrap gap-4 pt-4">
-              <a href="#" class="inline-flex items-center gap-2 px-6 py-3 rounded-lg bg-emerald-500 text-white font-medium hover:bg-emerald-600 transition-colors">
-                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+              <a
+                id="downloadCV"
+                href="./CV_ES.pdf"
+                download="Jorge_Loor_CV_ES.pdf"
+                target="_blank"
+                class="inline-flex items-center gap-2 px-6 py-3 rounded-lg bg-emerald-500 text-white font-medium hover:bg-emerald-600 transition-colors"
+              >
+                <svg
+                  class="w-5 h-5"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"
+                  ></path>
                 </svg>
-                <span data-es="Descargar CV" data-en="Download CV">Descargar CV</span>
+                <span data-es="Descargar CV" data-en="Download CV"
+                  >Descargar CV</span
+                >
               </a>
               <div class="flex items-center gap-3">
-                 <a href="https://github.com/theerudito" target="_blank" class="p-3 rounded-lg bg-secondary hover:bg-secondary/80 transition-colors"><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" /></svg></a>
+                <a
+                  href="https://github.com/theerudito"
+                  target="_blank"
+                  class="p-3 rounded-lg bg-secondary hover:bg-secondary/80 transition-colors"
+                  ><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"
+                    ><path
+                      d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"
+                    ></path></svg
+                  ></a
+                >
               </div>
             </div>
           </div>
           <div class="relative flex justify-center">
             <div class="relative">
-              <div class="absolute inset-0 bg-linear-to-br from-emerald-500/20 to-emerald-500/5 rounded-full blur-3xl"></div>
-              <div class="relative w-72 h-72 md:w-96 md:h-96 rounded-full bg-linear-to-br from-emerald-500 to-emerald-600 p-1">
-                <div class="w-full h-full rounded-full bg-background flex items-center justify-center">
-                  <span class="text-6xl md:text-8xl font-bold text-emerald-500">JL</span>
-                </div>
+              <div
+                class="absolute inset-0 bg-linear-to-br from-emerald-700/20 to-emerald-800/20 rounded-full blur-4xl"
+              >
+              </div>
+              <div class="w-full h-full flex items-center justify-center">
+                <img class="rounded-full" src="./logo.png" alt="" />
               </div>
             </div>
           </div>
@@ -152,99 +240,244 @@ import "./style.css";
       <section id="skills" class="py-20 px-6">
         <div class="max-w-6xl mx-auto">
           <div class="text-center mb-16">
-            <h2 class="text-3xl md:text-4xl font-bold mb-4" data-es="Mis Habilidades" data-en="My Skills">Mis Habilidades</h2>
-            <p class="text-muted-foreground" data-es="Tecnologías con las que trabajo" data-en="Technologies I work with">Tecnologías con las que trabajo</p>
+            <h2
+              class="text-3xl md:text-4xl font-bold mb-4"
+              data-es="Mis Habilidades"
+              data-en="My Skills"
+            >
+              Mis Habilidades
+            </h2>
+            <p
+              class="text-muted-foreground"
+              data-es="Tecnologías con las que trabajo"
+              data-en="Technologies I work with"
+            >
+              Tecnologías con las que trabajo
+            </p>
           </div>
 
-          <div id="skills-grid" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-4">
-             </div>
+          <div
+            id="skills-grid"
+            class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-4"
+          >
+          </div>
         </div>
       </section>
 
       <section id="courses" class="py-20 px-6 bg-secondary/30">
         <div class="max-w-6xl mx-auto">
           <div class="text-center mb-16">
-            <h2 class="text-3xl md:text-4xl font-bold mb-4" data-es="Mis Cursos" data-en="My Courses">Mis Cursos</h2>
-            <p class="text-muted-foreground" data-es="Recursos de aprendizaje que he completado" data-en="Learning resources I have completed">Recursos de aprendizaje que he completado</p>
+            <h2
+              class="text-3xl md:text-4xl font-bold mb-4"
+              data-es="Mis Cursos"
+              data-en="My Courses"
+            >
+              Mis Cursos
+            </h2>
+            <p
+              class="text-muted-foreground"
+              data-es="Recursos de aprendizaje que he completado"
+              data-en="Learning resources I have completed"
+            >
+              Recursos de aprendizaje que he completado
+            </p>
           </div>
 
-          <div id="courses-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
-            </div>
+          <div
+            id="courses-grid"
+            class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6"
+          >
+          </div>
         </div>
       </section>
 
       <section id="contact" class="py-20 px-6">
-		
         <div class="max-w-2xl mx-auto">
           <div class="text-center mb-16">
-            <h2 class="text-3xl md:text-4xl font-bold mb-4" data-es="Contáctame" data-en="Contact Me">Contáctame</h2>
-            <p class="text-muted-foreground" data-es="Estoy disponible para proyectos freelance" data-en="I'm available for freelance projects">Estoy disponible para proyectos freelance</p>
+            <h2
+              class="text-3xl md:text-4xl font-bold mb-4"
+              data-es="Contáctame"
+              data-en="Contact Me"
+            >
+              Contáctame
+            </h2>
+            <p
+              class="text-muted-foreground"
+              data-es="Estoy disponible para proyectos freelance"
+              data-en="I'm available for freelance projects"
+            >
+              Estoy disponible para proyectos freelance
+            </p>
           </div>
           <form id="contactForm" class="space-y-6">
             <div>
-              <label for="name" class="block text-sm font-medium mb-2" data-es="Nombre" data-en="Name">Nombre</label>
-              <input type="text" id="name" name="name" class="w-full px-4 py-3 rounded-lg bg-secondary border border-border focus:border-emerald-500 focus:ring-1 focus:ring-emerald-500 outline-none transition-colors" required />
+              <label
+                for="name"
+                class="block text-sm font-medium mb-2"
+                data-es="Nombre"
+                data-en="Name">Nombre</label
+              >
+              <input
+                type="text"
+                id="name"
+                name="name"
+                class="w-full px-4 py-3 rounded-lg bg-secondary border border-border focus:border-emerald-500 focus:ring-1 focus:ring-emerald-500 outline-none transition-colors"
+                required
+              />
             </div>
             <div>
-                <label for="email" class="block text-sm font-medium mb-2" data-es="Correo" data-en="Email">Correo</label>
-                <input type="email" id="email" name="email" class="w-full px-4 py-3 rounded-lg bg-secondary border border-border focus:border-emerald-500 focus:ring-1 focus:ring-emerald-500 outline-none transition-colors" required />
+              <label
+                for="email"
+                class="block text-sm font-medium mb-2"
+                data-es="Correo"
+                data-en="Email">Correo</label
+              >
+              <input
+                type="email"
+                id="email"
+                name="email"
+                class="w-full px-4 py-3 rounded-lg bg-secondary border border-border focus:border-emerald-500 focus:ring-1 focus:ring-emerald-500 outline-none transition-colors"
+                required
+              />
             </div>
             <div>
-                <label for="message" class="block text-sm font-medium mb-2" data-es="Mensaje" data-en="Message">Mensaje</label>
-                <textarea id="message" name="message" rows="5" class="w-full px-4 py-3 rounded-lg bg-secondary border border-border focus:border-emerald-500 focus:ring-1 focus:ring-emerald-500 outline-none transition-colors resize-none" required></textarea>
+              <label
+                for="message"
+                class="block text-sm font-medium mb-2"
+                data-es="Mensaje"
+                data-en="Message">Mensaje</label
+              >
+              <textarea
+                id="message"
+                name="message"
+                rows="5"
+                class="w-full px-4 py-3 rounded-lg bg-secondary border border-border focus:border-emerald-500 focus:ring-1 focus:ring-emerald-500 outline-none transition-colors resize-none"
+                required></textarea>
             </div>
-            <button type="submit" class="w-full py-3 rounded-lg bg-emerald-500 text-white font-medium hover:bg-emerald-600 transition-colors" data-es="Enviar Mensaje" data-en="Send Message">Enviar Mensaje</button>
+            <button
+              type="submit"
+              class="w-full py-3 rounded-lg bg-emerald-500 text-white font-medium hover:bg-emerald-600 transition-colors"
+              data-es="Enviar Mensaje"
+              data-en="Send Message">Enviar Mensaje</button
+            >
           </form>
         </div>
       </section>
 
       <footer class="py-8 px-6 border-t border-border">
-        <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4">
+        <div
+          class="max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-center gap-4"
+        >
           <p class="text-muted-foreground text-sm">
-            Erudito-Dev © <span id="currentYear">2024</span> <span data-es="Todos los derechos reservados" data-en="All rights reserved">Todos los derechos reservados</span>
+            Between Bytes Software © <span id="currentYear">2024</span>
+            <span
+              data-es="Todos los derechos reservados"
+              data-en="All rights reserved">Todos los derechos reservados</span
+            >
           </p>
         </div>
       </footer>
     </div>
 
-  <script>
-    const skills = [
-        { name: "JavaScript", color: "#F7DF1E" },
-        { name: "TypeScript", color: "#3178C6" },
-        { name: "React", color: "#61DAFB" },
-        { name: "C#", color: "#512BD4" },
-        { name: "Go", color: "#00ADD8" },
-        { name: "PostgresDB", color: "#336791" },
-        { name: "Unity", color: "#000000" },
-        { name: "WinDev", color: "#A0A0A0" },
-        { name: "MongoDB", color: "#47A248" },
-        { name: "Git", color: "#21d3dd" },
-    ];
+    <script>
+      const skills = [
+        {
+          name: "JavaScript",
+          color: "#F7DF1E",
+          svg: `<svg viewBox="0 0 24 24" fill="currentColor" class="w-12 h-12"><path d="M0 0h24v24H0V0zm22.034 18.276c-.175-1.095-.888-2.015-3.003-2.873-.736-.345-1.554-.585-1.797-1.14-.091-.33-.105-.51-.046-.705.15-.646.915-.84 1.515-.66.39.12.75.42.976.9 1.034-.676 1.034-.676 1.755-1.125-.27-.42-.404-.601-.586-.78-.63-.705-1.469-1.065-2.834-1.034l-.705.089c-.676.165-1.32.525-1.71 1.005-1.14 1.291-.811 3.541.569 4.471 1.365 1.02 3.361 1.244 3.616 2.205.24 1.17-.87 1.545-1.966 1.41-.811-.18-1.26-.586-1.755-1.336l-1.83 1.051c.21.48.45.689.81 1.109 1.74 1.756 6.09 1.666 6.871-1.004.029-.09.24-.705.074-1.65l.046.067zm-8.983-7.245h-2.248c0 1.938-.009 3.864-.009 5.805 0 1.232.063 2.363-.138 2.711-.33.689-1.18.601-1.566.48-.396-.196-.597-.466-.83-.855-.063-.105-.11-.196-.127-.196l-1.825 1.125c.305.63.75 1.172 1.324 1.517.855.51 2.004.675 3.207.405.783-.226 1.458-.691 1.811-1.411.51-.93.402-2.07.397-3.346.012-2.054 0-4.109 0-6.179l.004-.056z"/></svg>`,
+        },
+        {
+          name: "TypeScript",
+          color: "#3178C6",
+          svg: `<svg viewBox="0 0 24 24" fill="currentColor" class="w-12 h-12"><path d="M1.125 0C.502 0 0 .502 0 1.125v21.75C0 23.498.502 24 1.125 24h21.75c.623 0 1.125-.502 1.125-1.125V1.125C24 .502 23.498 0 22.875 0zm17.363 9.75c.612 0 1.154.037 1.627.111a6.38 6.38 0 0 1 1.306.34v2.458a3.95 3.95 0 0 0-.643-.361 5.093 5.093 0 0 0-.717-.26 5.453 5.453 0 0 0-1.426-.2c-.3 0-.573.028-.819.086a2.1 2.1 0 0 0-.623.242c-.17.104-.3.229-.393.374a.888.888 0 0 0-.14.49c0 .196.053.373.156.529.104.156.252.304.443.444s.423.276.696.41c.273.135.582.274.926.416.47.197.892.407 1.266.628.374.222.695.473.963.753.268.279.472.598.614.957.142.359.214.776.214 1.253 0 .657-.125 1.21-.373 1.656a3.033 3.033 0 0 1-1.012 1.085 4.38 4.38 0 0 1-1.487.596c-.566.12-1.163.18-1.79.18a9.916 9.916 0 0 1-1.84-.164 5.544 5.544 0 0 1-1.512-.493v-2.63a5.033 5.033 0 0 0 3.237 1.2c.333 0 .624-.03.872-.09.249-.06.456-.144.623-.25.166-.108.29-.234.373-.38a1.023 1.023 0 0 0-.074-1.089 2.12 2.12 0 0 0-.537-.5 5.597 5.597 0 0 0-.807-.444 27.72 27.72 0 0 0-1.007-.436c-.918-.383-1.602-.852-2.053-1.405-.45-.553-.676-1.222-.676-2.005 0-.614.123-1.141.369-1.582.246-.441.58-.804 1.004-1.089a4.494 4.494 0 0 1 1.47-.629 7.536 7.536 0 0 1 1.77-.201zm-15.113.188h9.563v2.166H9.506v9.646H6.789v-9.646H3.375z"/></svg>`,
+        },
+        {
+          name: "React",
+          color: "#61DAFB",
+          svg: `<svg fill="currentColor" class="w-12 h-12" viewBox="0 0 24 24"><path d="M14.23 12.004a2.236 2.236 0 0 1-2.235 2.236 2.236 2.236 0 0 1-2.236-2.236 2.236 2.236 0 0 1 2.235-2.236 2.236 2.236 0 0 1 2.236 2.236m2.648-10.69c-1.346 0-3.107.96-4.888 2.622-1.78-1.653-3.542-2.602-4.887-2.602-.41 0-.783.093-1.106.278-1.375.793-1.683 3.264-.973 6.365C1.98 8.917 0 10.42 0 12.004c0 1.59 1.99 3.097 5.043 4.03-.704 3.113-.39 5.588.988 6.38.32.187.69.275 1.102.275 1.345 0 3.107-.96 4.888-2.624 1.78 1.654 3.542 2.603 4.887 2.603.41 0 .783-.09 1.106-.275 1.374-.792 1.683-3.263.973-6.365C22.02 15.096 24 13.59 24 12.004c0-1.59-1.99-3.097-5.043-4.032.704-3.11.39-5.587-.988-6.38a2.17 2.17 0 0 0-1.092-.278zm-.005 1.09v.006c.225 0 .406.044.558.127.666.382.955 1.835.73 3.704-.054.46-.142.945-.25 1.44a23.5 23.5 0 0 0-3.107-.534A24 24 0 0 0 12.769 4.7c1.592-1.48 3.087-2.292 4.105-2.295zm-9.77.02c1.012 0 2.514.808 4.11 2.28-.686.72-1.37 1.537-2.02 2.442a23 23 0 0 0-3.113.538 15 15 0 0 1-.254-1.42c-.23-1.868.054-3.32.714-3.707.19-.09.4-.127.563-.132zm4.882 3.05q.684.704 1.36 1.564c-.44-.02-.89-.034-1.36-.034s-.92.015-1.36.034a15 15 0 0 1 1.36-1.564M12 8.1c.74 0 1.477.034 2.202.093q.61.874 1.183 1.86.557.961 1.018 1.946c-.308.655-.646 1.31-1.013 1.95-.38.66-.773 1.288-1.18 1.87a25.6 25.6 0 0 1-4.412.005 27 27 0 0 1-1.183-1.86q-.557-.961-1.018-1.946a25 25 0 0 1 1.013-1.954c.38-.66.773-1.286 1.18-1.868A25 25 0 0 1 12 8.098zm-3.635.254c-.24.377-.48.763-.704 1.16q-.336.585-.635 1.174c-.265-.656-.49-1.31-.676-1.947.64-.15 1.315-.283 2.015-.387m7.26 0q1.044.153 2.006.387c-.18.632-.405 1.282-.66 1.933a26 26 0 0 0-1.346-2.32m3.063.675q.727.226 1.375.498c1.732.74 2.852 1.708 2.852 2.476-.005.768-1.125 1.74-2.857 2.475-.42.18-.88.342-1.355.493a24 24 0 0 0-1.1-2.98c.45-1.017.81-2.01 1.085-2.964zm-13.395.004c.278.96.645 1.957 1.1 2.98a23 23 0 0 0-1.086 2.964c-.484-.15-.944-.318-1.37-.5-1.732-.737-2.852-1.706-2.852-2.474s1.12-1.742 2.852-2.476c.42-.18.88-.342 1.356-.494m11.678 4.28c.265.657.49 1.312.676 1.948-.64.157-1.316.29-2.016.39a26 26 0 0 0 1.341-2.338zm-9.945.02c.2.392.41.783.64 1.175q.345.586.705 1.143a22 22 0 0 1-2.006-.386c.18-.63.406-1.282.66-1.933zM17.92 16.32c.112.493.2.968.254 1.423.23 1.868-.054 3.32-.714 3.708-.147.09-.338.128-.563.128-1.012 0-2.514-.807-4.11-2.28.686-.72 1.37-1.536 2.02-2.44 1.107-.118 2.154-.3 3.113-.54zm-11.83.01c.96.234 2.006.415 3.107.532.66.905 1.345 1.727 2.035 2.446-1.595 1.483-3.092 2.295-4.11 2.295a1.2 1.2 0 0 1-.553-.132c-.666-.38-.955-1.834-.73-3.703.054-.46.142-.944.25-1.438zm4.56.64c.44.02.89.034 1.36.034s.92-.015 1.36-.034a15 15 0 0 1-1.36 1.564c-.44-.45-.908-.97-1.36-1.564"/></svg>`,
+        },
+        {
+          name: "C#",
+          color: "#512BD4",
+          svg: `<svg preserveAspectRatio="xMidYMid" class="w-12 h-12" viewBox="0 -1.43 255.58 290.11"><path fill="#a179dc" d="M255.57 84.45c0-4.83-1.04-9.1-3.13-12.76a24.4 24.4 0 0 0-9.24-9C209.17 43.05 175.1 23.5 141.1 3.86c-9.17-5.3-18.06-5.1-27.16.27-13.54 7.98-81.35 46.83-101.55 58.53C4.06 67.5.02 74.87 0 84.44v118.37c0 4.72 1 8.9 2.99 12.51 2.05 3.72 5.17 6.82 9.38 9.26 20.21 11.7 88.02 50.55 101.56 58.53 9.11 5.38 18 5.57 27.17.27 34.02-19.64 68.08-39.2 102.1-58.81a24.33 24.33 0 0 0 9.4-9.25c1.99-3.61 2.98-7.8 2.98-12.52l-.01-118.35"/><path fill="#280068" d="M128.18 143.24 2.98 215.33c2.06 3.7 5.18 6.8 9.4 9.25 20.2 11.7 88.01 50.55 101.55 58.53 9.11 5.38 18 5.57 27.17.27 34.02-19.64 68.08-39.2 102.1-58.81a24.33 24.33 0 0 0 9.4-9.25z"/><path fill="#390091" d="M255.57 84.45c0-4.83-1.04-9.1-3.13-12.76l-124.26 71.55 124.41 72.07c2-3.6 2.99-7.79 3-12.51 0 0 0-78.9-.02-118.35"/><g fill="#fff"><path d="M201.9 116.3v13.47h13.47v-13.48h6.73v13.48h13.48v6.73H222.1v13.48h13.48v6.74H222.1v13.47h-6.73V156.7h-13.48v13.48h-6.73V156.7h-13.48v-6.73h13.47V136.5h-13.47v-6.74h13.47v-13.48zm13.47 20.2h-13.48v13.48h13.48z"/><path d="M128.46 48.63a94.96 94.96 0 0 1 82.26 47.45l-.16-.27-41.35 23.8A47.28 47.28 0 0 0 129 96.33h-.54a47.3 47.3 0 0 0-47.3 47.3 47.08 47.08 0 0 0 6.23 23.47 47.28 47.28 0 0 0 82.29-.27l-.2.35 41.29 23.91a94.97 94.97 0 0 1-81.25 47.54h-1.06a94.96 94.96 0 0 1-95-95 95 95 0 0 1 95-95z"/></g></svg>`,
+        },
+        {
+          name: "Go",
+          color: "#00ADD8",
+          svg: `<svg viewBox="0 0 207 78" class="w-12 h-12" ><g fill="currentColor" fill-rule="evenodd"><path d="M16.2 24.1c-.4 0-.5-.2-.3-.5l2.1-2.7c.2-.3.7-.5 1.1-.5h35.7c.4 0 .5.3.3.6l-1.7 2.6c-.2.3-.7.6-1 .6zM1.1 33.3c-.4 0-.5-.2-.3-.5l2.1-2.7c.2-.3.7-.5 1.1-.5h45.6c.4 0 .6.3.5.6l-.8 2.4c-.1.4-.5.6-.9.6zm24.2 9.2c-.4 0-.5-.3-.3-.6l1.4-2.5c.2-.3.6-.6 1-.6h20c.4 0 .6.3.6.7l-.2 2.4c0 .4-.4.7-.7.7zm103.8-20.2c-6.3 1.6-10.6 2.8-16.8 4.4-1.5.4-1.6.5-2.9-1-1.5-1.7-2.6-2.8-4.7-3.8-6.3-3.1-12.4-2.2-18.1 1.5-6.8 4.4-10.3 10.9-10.2 19 .1 8 5.6 14.6 13.5 15.7 6.8.9 12.5-1.5 17-6.6.9-1.1 1.7-2.3 2.7-3.7H90.3c-2.1 0-2.6-1.3-1.9-3 1.3-3.1 3.7-8.3 5.1-10.9.3-.6 1-1.6 2.5-1.6h36.4c-.2 2.7-.2 5.4-.6 8.1-1.1 7.2-3.8 13.8-8.2 19.6-7.2 9.5-16.6 15.4-28.5 17-9.8 1.3-18.9-.6-26.9-6.6-7.4-5.6-11.6-13-12.7-22.2-1.3-10.9 1.9-20.7 8.5-29.3C71.1 9.6 80.5 3.7 92 1.6c9.4-1.7 18.4-.6 26.5 4.9 5.3 3.5 9.1 8.3 11.6 14.1.6.9.2 1.4-1 1.7"/><path fill-rule="nonzero" d="M162.2 77.6c-9.1-.2-17.4-2.8-24.4-8.8-5.9-5.1-9.6-11.6-10.8-19.3-1.8-11.3 1.3-21.3 8.1-30.2 7.3-9.6 16.1-14.6 28-16.7 10.2-1.8 19.8-.8 28.5 5.1 7.9 5.4 12.8 12.7 14.1 22.3 1.7 13.5-2.2 24.5-11.5 33.9-6.6 6.7-14.7 10.9-24 12.8-2.7.5-5.4.6-8 .9M186 37.2c-.1-1.3-.1-2.3-.3-3.3-1.8-9.9-10.9-15.5-20.4-13.3-9.3 2.1-15.3 8-17.5 17.4-1.8 7.8 2 15.7 9.2 18.9 5.5 2.4 11 2.1 16.3-.6 7.9-4.1 12.2-10.5 12.7-19.1"/></g></svg>`,
+        },
+        {
+          name: "PostgresDB",
+          color: "#336791",
+          svg: `<svg xml:space="preserve" class="w-12 h-12" viewBox="0 0 432.071 445.383"><g style="fill-rule:nonzero;clip-rule:nonzero;fill:none;stroke:#fff;stroke-width:12.4651;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4"><path d="M323.205 324.227c2.833-23.601 1.984-27.062 19.563-23.239l4.463.392c13.517.615 31.199-2.174 41.587-7 22.362-10.376 35.622-27.7 13.572-23.148-50.297 10.376-53.755-6.655-53.755-6.655 53.111-78.803 75.313-178.836 56.149-203.322-52.27-66.789-142.748-35.206-144.262-34.386l-.482.089c-9.938-2.062-21.06-3.294-33.554-3.496-22.761-.374-40.032 5.967-53.133 15.904 0 0-161.408-66.498-153.899 83.628 1.597 31.936 45.777 241.655 98.47 178.31 19.259-23.163 37.871-42.748 37.871-42.748 9.242 6.14 20.307 9.272 31.912 8.147l.897-.765c-.281 2.876-.157 5.689.359 9.019-13.572 15.167-9.584 17.83-36.723 23.416-27.457 5.659-11.326 15.734-.797 18.367 12.768 3.193 42.305 7.716 62.268-20.224l-.795 3.188c5.325 4.26 4.965 30.619 5.72 49.452.756 18.834 2.017 36.409 5.856 46.771 3.839 10.36 8.369 37.05 44.036 29.406 29.809-6.388 52.6-15.582 54.677-101.107" style="fill:#000;stroke:#000;stroke-width:37.3953;stroke-linecap:butt;stroke-linejoin:miter"/><path d="M402.395 271.23c-50.302 10.376-53.76-6.655-53.76-6.655 53.111-78.808 75.313-178.843 56.153-203.326-52.27-66.785-142.752-35.2-144.262-34.38l-.486.087c-9.938-2.063-21.06-3.292-33.56-3.496-22.761-.373-40.026 5.967-53.127 15.902 0 0-161.411-66.495-153.904 83.63 1.597 31.938 45.776 241.657 98.471 178.312 19.26-23.163 37.869-42.748 37.869-42.748 9.243 6.14 20.308 9.272 31.908 8.147l.901-.765c-.28 2.876-.152 5.689.361 9.019-13.575 15.167-9.586 17.83-36.723 23.416-27.459 5.659-11.328 15.734-.796 18.367 12.768 3.193 42.307 7.716 62.266-20.224l-.796 3.188c5.319 4.26 9.054 27.711 8.428 48.969-.626 21.259-1.044 35.854 3.147 47.254 4.191 11.4 8.368 37.05 44.042 29.406 29.809-6.388 45.256-22.942 47.405-50.555 1.525-19.631 4.976-16.729 5.194-34.28l2.768-8.309c3.192-26.611.507-35.196 18.872-31.203l4.463.392c13.517.615 31.208-2.174 41.591-7 22.358-10.376 35.618-27.7 13.573-23.148z" style="fill:#336791;stroke:none" stroke="none"/><path d="M215.866 286.484c-1.385 49.516.348 99.377 5.193 111.495 4.848 12.118 15.223 35.688 50.9 28.045 29.806-6.39 40.651-18.756 45.357-46.051 3.466-20.082 10.148-75.854 11.005-87.281M173.104 38.256S11.583-27.76 19.092 122.365c1.597 31.938 45.779 241.664 98.473 178.316 19.256-23.166 36.671-41.335 36.671-41.335M260.349 26.207c-5.591 1.753 89.848-34.889 144.087 34.417 19.159 24.484-3.043 124.519-56.153 203.329"/><path d="M348.282 263.953s3.461 17.036 53.764 6.653c22.04-4.552 8.776 12.774-13.577 23.155-18.345 8.514-59.474 10.696-60.146-1.069-1.729-30.355 21.647-21.133 19.96-28.739-1.525-6.85-11.979-13.573-18.894-30.338-6.037-14.633-82.796-126.849 21.287-110.183 3.813-.789-27.146-99.002-124.553-100.599-97.385-1.597-94.19 119.762-94.19 119.762" style="stroke-linejoin:bevel"/><path d="M188.604 274.334c-13.577 15.166-9.584 17.829-36.723 23.417-27.459 5.66-11.326 15.733-.797 18.365 12.768 3.195 42.307 7.718 62.266-20.229 6.078-8.509-.036-22.086-8.385-25.547-4.034-1.671-9.428-3.765-16.361 3.994z"/><path d="M187.715 274.069c-1.368-8.917 2.93-19.528 7.536-31.942 6.922-18.626 22.893-37.255 10.117-96.339-9.523-44.029-73.396-9.163-73.436-3.193-.039 5.968 2.889 30.26-1.067 58.548-5.162 36.913 23.488 68.132 56.479 64.938"/><path d="M172.517 141.7c-.288 2.039 3.733 7.48 8.976 8.207 5.234.73 9.714-3.522 9.998-5.559.284-2.039-3.732-4.285-8.977-5.015-5.237-.731-9.719.333-9.996 2.367z" style="fill:#fff;stroke-width:4.155;stroke-linecap:butt;stroke-linejoin:miter"/><path d="M331.941 137.543c.284 2.039-3.732 7.48-8.976 8.207-5.238.73-9.718-3.522-10.005-5.559-.277-2.039 3.74-4.285 8.979-5.015 5.239-.73 9.718.333 10.002 2.368z" style="fill:#fff;stroke-width:2.0775;stroke-linecap:butt;stroke-linejoin:miter"/><path d="M350.676 123.432c.863 15.994-3.445 26.888-3.988 43.914-.804 24.748 11.799 53.074-7.191 81.435"/></g></svg>`,
+        },
+        {
+          name: "Unity",
+          color: "#4F4F4F",
+          svg: `<svg preserveAspectRatio="xMidYMid" class="w-12 h-12" viewBox="0 0 256 263"><path d="M166.9 131.2L212.8 52l22.2 79.2-22.2 79.3-46-79.3zm-22.4 13l46 79.2-80-20.5L52.6 144h91.8zM190.4 39l-45.9 79.3H52.7l57.7-58.8 80-20.5zm65.5 65.2L228 0 123.4 28l-15.5 27.2-31.4-.2L0 131.2l76.5 76.3 31.4-.2 15.5 27.2 104.5 27.9 28-104.2-15.9-27 16-27z" fill="currentColor"/></svg>`,
+        },
+        {
+          name: "WinDev",
+          color: "#F05032",
+          svg: `<svg xmlns="http://www.w3.org/2000/svg" class="w-12 h-12" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 158.28 115.61"><defs><linearGradient id="Dégradé_sans_nom_135" x1="121.52" y1="1.45" x2="121.52" y2="115.61" gradientUnits="userSpaceOnUse"><stop offset=".1" stop-color="#92561a"/><stop offset=".4" stop-color="#d0661c"/><stop offset="1" stop-color="#e3a51a"/></linearGradient><linearGradient id="Dégradé_sans_nom_117" x1="35.59" y1="0" x2="35.59" y2="113.49" gradientUnits="userSpaceOnUse"><stop offset=".2" stop-color="#1d7097"/><stop offset=".6" stop-color="#269fdb"/><stop offset="1" stop-color="#83bbe5"/></linearGradient><linearGradient id="Dégradé_sans_nom_104" x1="78.24" y1="115.61" x2="78.24" y2="0" gradientUnits="userSpaceOnUse"><stop offset=".13" stop-color="#a1851d"/><stop offset=".7" stop-color="#edbf26"/><stop offset="1" stop-color="#f9df5d"/></linearGradient></defs><g id="V2"><g id="Logo-Version-SaaS"><path d="M132.72,4.48c-.42.42-.84.85-1.26,1.3-1.66,1.79-3.25,3.81-4.75,6.04-1.13,1.67-2.2,3.46-3.22,5.36-.68,1.27-1.34,2.58-1.97,3.94-2.84,6.12-5.15,13.19-6.78,21.01l-6.47,31.33c-.72,3.47-1.58,6.8-2.56,9.96-.73,2.37-1.54,4.65-2.4,6.83-.58,1.45-1.18,2.86-1.81,4.22-.63,1.36-1.29,2.68-1.97,3.94-2.72,5.06-5.84,9.34-9.24,12.7-1.77,1.75-3.63,3.25-5.54,4.48h44.45c11.34,0,21.91-14.14,26.29-35.2l.7-3.6v-.03s.01-.03.01-.03c5.2-24.98.34-53.72-11.55-68.33-2.03-2.5-4.91-5.3-8.46-6.96-.29.23-.59.45-.88.69-.88.72-1.75,1.5-2.6,2.34Z" fill="url(#Dégradé_sans_nom_135)" stroke-width="0"/><path d="M27.16,106.89c2.78-3.55,5.31-7.76,7.51-12.55.95-2.05,1.83-4.21,2.65-6.46,1.64-4.51,3.03-9.41,4.11-14.65l6.17-30.86c.72-3.49,1.57-6.83,2.55-10.01.49-1.59,1.01-3.14,1.56-4.64,1.1-3.01,2.31-5.84,3.62-8.48s2.73-5.09,4.23-7.33c.75-1.12,1.52-2.19,2.32-3.2,1.19-1.52,2.43-2.92,3.7-4.18,1.28-1.27,2.59-2.4,3.94-3.4.54-.4,1.09-.77,1.65-1.13H29.07C17.73,0,7.17,14.14,2.78,35.2l-.7,3.6v.03s-.01.03-.01.03c-5.2,24.98-.34,53.72,11.55,68.33,1.78,2.19,4.2,4.61,7.16,6.29,2.24-1.83,4.37-4.04,6.38-6.6Z" fill="url(#Dégradé_sans_nom_117)" stroke-width="0"/><path d="M126.91,0h-39.97c-14.08,0-27.1,17.35-32.42,43.18l-6.16,30.83c-3.78,18.34-11.11,32.72-20.39,41.17,1.09.27,2.22.42,3.41.42h37.62c14.02,0,27.03-17.26,32.37-42.95l6.46-31.33c3.84-18.44,11.29-32.86,20.69-41.22-.53-.06-1.06-.1-1.6-.1Z" fill="url(#Dégradé_sans_nom_104)" stroke-width="0"/></g></g></svg>`,
+        },
+        {
+          name: "MongoDB",
+          color: "#47A248",
+          svg: `<svg fill="currentColor" viewBox="0 0 120 257"class="w-12 h-12" ><path fill="#00ed64" d="M82.323 28.55C71.537 15.795 62.249 2.84 60.35.15c-.2-.2-.5-.2-.7 0-1.897 2.69-11.185 15.645-21.971 28.4C-54.902 146.238 52.26 225.661 52.26 225.661l.9.597c.798 12.258 2.795 29.896 2.795 29.896h7.99s1.998-17.539 2.797-29.896l.899-.697c.1 0 107.263-79.323 14.68-197.01ZM59.95 223.867s-4.793-4.086-6.092-6.179v-.199l5.793-128.151c0-.4.6-.4.6 0l5.792 128.151v.199c-1.299 2.093-6.093 6.179-6.093 6.179"/></svg>`,
+        },
+        {
+          name: "Git",
+          color: "#F05032",
+          svg: `<svg fill="currentColor" class="w-12 h-12" viewBox="0 0 24 24"><path d="M23.546 10.93 13.067.452a1.55 1.55 0 0 0-2.188 0L8.708 2.627l2.76 2.76a1.84 1.84 0 0 1 1.889.441c.516.515.658 1.258.428 1.909l2.658 2.658a1.838 1.838 0 0 1 1.889 3.045c-.72.72-1.889.72-2.609 0a1.85 1.85 0 0 1-.404-1.996L12.86 8.955v6.525q.263.13.488.348a1.827 1.827 0 1 1-2.584-.001q.265-.262.607-.43V8.835a2.3 2.3 0 0 1-.607-.43 1.83 1.83 0 0 1-.396-2.009L7.636 3.7.45 10.881c-.6.605-.6 1.584 0 2.189l10.48 10.477a1.545 1.545 0 0 0 2.186 0l10.43-10.43a1.544 1.544 0 0 0 0-2.187"/></svg>`,
+        },
+        {
+          name: "Github",
+          color: "#181717",
+          svg: `<svg viewBox="0 0 24 24" fill="currentColor" class="w-12 h-12"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>`,
+        },
+        {
+          name: "Docker",
+          color: "#2496ED",
+          svg: `<svg viewBox="0 0 24 24" fill="currentColor" class="w-12 h-12" ><path d="M13.98 11.08h2.12a.19.19 0 0 0 .19-.19V9.01a.19.19 0 0 0-.19-.19h-2.12a.18.18 0 0 0-.18.18v1.9c0 .1.08.18.18.18m-2.95-5.43h2.12a.19.19 0 0 0 .18-.19V3.57a.19.19 0 0 0-.18-.18h-2.12a.18.18 0 0 0-.19.18v1.9c0 .1.09.18.19.18m0 2.71h2.12a.19.19 0 0 0 .18-.18V6.29a.19.19 0 0 0-.18-.18h-2.12a.18.18 0 0 0-.19.18v1.89c0 .1.09.18.19.18m-2.93 0h2.12a.19.19 0 0 0 .18-.18V6.29a.18.18 0 0 0-.18-.18H8.1a.18.18 0 0 0-.18.18v1.89c0 .1.08.18.18.18m-2.96 0h2.11a.19.19 0 0 0 .19-.18V6.29a.18.18 0 0 0-.19-.18H5.14a.19.19 0 0 0-.19.18v1.89c0 .1.08.18.19.18m5.89 2.72h2.12a.19.19 0 0 0 .18-.19V9.01a.19.19 0 0 0-.18-.19h-2.12a.18.18 0 0 0-.19.18v1.9c0 .1.09.18.19.18m-2.93 0h2.12a.18.18 0 0 0 .18-.19V9.01a.18.18 0 0 0-.18-.19H8.1a.18.18 0 0 0-.18.18v1.9c0 .1.08.18.18.18m-2.96 0h2.11a.18.18 0 0 0 .19-.19V9.01a.18.18 0 0 0-.18-.19H5.14a.19.19 0 0 0-.19.19v1.88c0 .1.08.19.19.19m-2.92 0h2.12a.18.18 0 0 0 .18-.19V9.01a.18.18 0 0 0-.18-.19H2.22a.18.18 0 0 0-.19.18v1.9c0 .1.08.18.19.18m21.54-1.19c-.06-.05-.67-.51-1.95-.51-.34 0-.68.03-1.01.09a3.77 3.77 0 0 0-1.72-2.57l-.34-.2-.23.33a4.6 4.6 0 0 0-.6 1.43c-.24.97-.1 1.88.4 2.66a4.7 4.7 0 0 1-1.75.42H.76a.75.75 0 0 0-.76.75 11.38 11.38 0 0 0 .7 4.06 6.03 6.03 0 0 0 2.4 3.12c1.18.73 3.1 1.14 5.28 1.14.98 0 1.96-.08 2.93-.26a12.25 12.25 0 0 0 3.82-1.4 10.5 10.5 0 0 0 2.61-2.13c1.25-1.42 2-3 2.55-4.4h.23c1.37 0 2.21-.55 2.68-1 .3-.3.55-.66.7-1.06l.1-.28Z"/></svg>`,
+        },
+      ];
 
-    const courses = [
+      const courses = [
         { name: "HTML", color: "#E34F26" },
         { name: "CSS", color: "#1572B6" },
         { name: "JavaScript", color: "#F7DF1E" },
         { name: "React", color: "#61DAFB" },
         { name: "C#", color: "#512BD4" },
         { name: "Go", color: "#00ADD8" },
-    ];
+      ];
 
-    const skillsContainer = document.getElementById('skills-grid');
-    const skillsHTML = skills.map(skill => `
-        <div class="group p-6 rounded-xl bg-card border border-border hover:border-emerald-500/50 transition-all duration-300 hover:-translate-y-1">
-            <div class="w-12 h-12 mx-auto mb-4 rounded-lg flex items-center justify-center text-white font-bold text-lg" style="background-color: ${skill.color}">
-                ${skill.name.charAt(0)}
+      // Configuración por defecto y localStorage
+      let currentLanguage = localStorage.getItem("language") || "es";
+      let isDarkMode = localStorage.getItem("darkMode") !== "false"; // Por defecto true
+
+      // Inicialización del DOM
+      const skillsContainer = document.getElementById("skills-grid");
+      const skillsHTML = skills
+        .map(
+          (skill) => `
+        <div class="cursor-pointer group p-6 rounded-xl bg-card border border-border hover:border-emerald-500/50 transition-all duration-300 hover:-translate-y-1">
+            <div class="w-12 h-12 mx-auto mb-4 rounded-lg flex items-center justify-center" style="color: ${skill.color}">
+                ${skill.svg}
             </div>
             <p class="text-center text-sm font-medium">${skill.name}</p>
         </div>
-    `).join('');
-    if (skillsContainer) {
-      skillsContainer.innerHTML = skillsHTML;
-    }
+    `,
+        )
+        .join("");
+      if (skillsContainer) {
+        skillsContainer.innerHTML = skillsHTML;
+      }
 
-    const coursesContainer = document.getElementById('courses-grid');
-    const coursesHTML = courses.map(course => `
+      const coursesContainer = document.getElementById("courses-grid");
+      const coursesHTML = courses
+        .map(
+          (course) => `
         <div class="group p-6 rounded-xl bg-card border border-border hover:border-emerald-500/50 transition-all duration-300">
             <div class="w-full h-32 rounded-lg mb-4 flex items-center justify-center" style="background-color: ${course.color}15">
                 <span class="text-4xl font-bold" style="color: ${course.color}">${course.name}</span>
@@ -257,82 +490,118 @@ import "./style.css";
                 </svg>
             </a>
         </div>
-    `).join('');
-    if (coursesContainer) {
-      coursesContainer.innerHTML = coursesHTML;
-    }
-
-    const currentYearElement = document.getElementById('currentYear');
-    if (currentYearElement) {
-      currentYearElement.textContent = new Date().getFullYear().toString();
-    }
-
-    let currentLanguage = 'es';
-    
-    function updateLanguage() {
-      const elements = document.querySelectorAll('[data-es][data-en]');
-      elements.forEach(el => {
-        const text = currentLanguage === 'es' ? el.getAttribute('data-es') : el.getAttribute('data-en');
-        if (el instanceof HTMLInputElement && el.hasAttribute('placeholder')) {
-          el.placeholder = text || "";
-        } else if (el.hasAttribute('data-es') && el.hasAttribute('data-en')) {
-          el.textContent = text;
-        }
-      });
-      
-      const langToggle = document.getElementById('langToggle');
-      if (langToggle) {
-        langToggle.textContent = currentLanguage === 'es' ? 'EN' : 'ES';
+    `,
+        )
+        .join("");
+      if (coursesContainer) {
+        coursesContainer.innerHTML = coursesHTML;
       }
-      document.documentElement.lang = currentLanguage;
-    }
 
-    const langToggleBtn = document.getElementById('langToggle');
-    if (langToggleBtn) {
-      langToggleBtn.addEventListener('click', () => {
-        currentLanguage = currentLanguage === 'es' ? 'en' : 'es';
-        updateLanguage();
-      });
-    }
+      const currentYearElement = document.getElementById("currentYear");
+      if (currentYearElement) {
+        currentYearElement.textContent = new Date().getFullYear().toString();
+      }
 
-    let isDarkMode = true;
-    
-    function updateDarkMode() {
-      document.documentElement.classList.toggle('dark', isDarkMode);
-      const sunIcon = document.querySelector('.sun-icon');
-      const moonIcon = document.querySelector('.moon-icon');
-      
-      if (sunIcon && moonIcon) {
-        if (isDarkMode) {
-          sunIcon.classList.add('hidden');
-          moonIcon.classList.remove('hidden');
-        } else {
-          sunIcon.classList.remove('hidden');
-          moonIcon.classList.add('hidden');
+      // Función para actualizar el CV según el idioma
+      function updateCV() {
+        const downloadCV = document.getElementById("downloadCV") as HTMLAnchorElement;
+        if (downloadCV) {
+          if (currentLanguage === "en") {
+            downloadCV.href = "./CV_EN.pdf";
+            downloadCV.setAttribute("download", "Jorge_Loor_CV_EN.pdf");
+          } else {
+            downloadCV.href = "./CV_ES.pdf";
+            downloadCV.setAttribute("download", "Jorge_Loor_CV_ES.pdf");
+          }
         }
       }
-    }
 
-    const darkToggleBtn = document.getElementById('darkToggle');
-    if (darkToggleBtn) {
-      darkToggleBtn.addEventListener('click', () => {
-        isDarkMode = !isDarkMode;
-        updateDarkMode();
-      });
-    }
+      // Función para actualizar el idioma
+      function updateLanguage() {
+        const elements = document.querySelectorAll("[data-es][data-en]");
+        elements.forEach((el) => {
+          const text =
+            currentLanguage === "es"
+              ? el.getAttribute("data-es")
+              : el.getAttribute("data-en");
+          if (
+            el instanceof HTMLInputElement &&
+            el.hasAttribute("placeholder")
+          ) {
+            el.placeholder = text || "";
+          } else if (el.hasAttribute("data-es") && el.hasAttribute("data-en")) {
+            el.textContent = text;
+          }
+        });
 
-    const contactForm = document.getElementById('contactForm');
-    if (contactForm) {
-      contactForm.addEventListener('submit', (e) => {
-      e.preventDefault();
-      const message = currentLanguage === 'es' ? 'Mensaje enviado!' : 'Message sent!';
-      alert(message);
-      (e.target as HTMLFormElement).reset();
-    })};
+        const langToggle = document.getElementById("langToggle");
+        if (langToggle) {
+          langToggle.textContent = currentLanguage === "es" ? "EN" : "ES";
+        }
 
-    updateLanguage();
-    updateDarkMode();
-  </script>
+        document.documentElement.lang = currentLanguage;
 
-</body>
+        // Actualizar CV cuando cambia el idioma
+        updateCV();
+
+        // Guardar en localStorage
+        localStorage.setItem("language", currentLanguage);
+      }
+
+      // Event listener para cambio de idioma
+      const langToggleBtn = document.getElementById("langToggle");
+      if (langToggleBtn) {
+        langToggleBtn.addEventListener("click", () => {
+          currentLanguage = currentLanguage === "es" ? "en" : "es";
+          updateLanguage();
+        });
+      }
+
+      // Función para actualizar el modo oscuro
+      function updateDarkMode() {
+        document.documentElement.classList.toggle("dark", isDarkMode);
+        const sunIcon = document.querySelector(".sun-icon");
+        const moonIcon = document.querySelector(".moon-icon");
+
+        if (sunIcon && moonIcon) {
+          if (isDarkMode) {
+            sunIcon.classList.add("hidden");
+            moonIcon.classList.remove("hidden");
+          } else {
+            sunIcon.classList.remove("hidden");
+            moonIcon.classList.add("hidden");
+          }
+        }
+
+        // Guardar en localStorage
+        localStorage.setItem("darkMode", isDarkMode.toString());
+      }
+
+      // Event listener para cambio de modo oscuro
+      const darkToggleBtn = document.getElementById("darkToggle");
+      if (darkToggleBtn) {
+        darkToggleBtn.addEventListener("click", () => {
+          isDarkMode = !isDarkMode;
+          updateDarkMode();
+        });
+      }
+
+      // Event listener para el formulario
+      const contactForm = document.getElementById("contactForm");
+      if (contactForm) {
+        contactForm.addEventListener("submit", (e) => {
+          e.preventDefault();
+          const message =
+            currentLanguage === "es" ? "Mensaje enviado!" : "Message sent!";
+          alert(message);
+          (e.target as HTMLFormElement).reset();
+        });
+      }
+
+      // Inicializar la aplicación con valores guardados
+      updateLanguage();
+      updateDarkMode();
+      updateCV();
+    </script>
+  </body>
 </html>
